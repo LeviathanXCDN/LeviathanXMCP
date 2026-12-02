@@ -1,5 +1,7 @@
 # Leviathan X MCP integration status
 
+[![mcptry](https://mcptry.com/badge/io.github.LeviathanXCDN/leviathanx)](https://mcptry.com/servers/io.github.LeviathanXCDN/leviathanx)
+
 This repository currently contains documentation only; it does not contain an MCP server implementation. The [toolkit](https://github.com/LeviathanXCDN/leviathan-x-toolkit) prints a remote configuration with `levx mcp-config`.
 
 ## What is documented
