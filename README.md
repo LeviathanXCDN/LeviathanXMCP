@@ -7,7 +7,7 @@
 
 Official remote Model Context Protocol (MCP) server for **[Leviathan X](https://leviathanx.org)** (`leviathanx-defensive-mcp v2.0.0`).
 
-Query **36.8M+ live internet-exposed assets**, **71K+ CVEs**, **CISA KEV / FIRST EPSS**, **Autonomous AI agent & MCP server exposures**, passive CT/archive OSINT, and authorized live DNS/TLS drift checks directly from Claude, Cursor, Antigravity, Codex, or any MCP-compatible client.
+Query **37.1M+ live internet-exposed assets** (**74.6M+ total records**, **20.1M+ unique IPs**), **71K+ indexed CVEs**, **1,826 CISA KEVs / FIRST EPSS**, **346K+ Autonomous AI & C2 hosts**, passive CT/archive OSINT, and authorized live DNS/TLS drift checks directly from Claude, Cursor, Antigravity, or any MCP-compatible client.
 
 - **Remote Endpoint:** `https://api.leviathanx.org/mcp` (Streamable HTTP, `2025-03-26` & `2024-11-05`)
 - **Zero-Key Free Tier:** Works out of the box with **no API key** — up to **20 queries/day** (30 pages/query), plus **0-credit** default CISA KEV feed, `cidr_calc`, and `key_quota_status`.
