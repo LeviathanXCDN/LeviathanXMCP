@@ -136,4 +136,4 @@ curl -sS -X POST "https://api.leviathanx.org/mcp" \
 - **Platform & API Keys:** [https://leviathanx.org](https://leviathanx.org)
 - **API Documentation:** [https://leviathanx.org/docs#mcp](https://leviathanx.org/docs#mcp)
 - **CLI Toolkit:** [LeviathanXCDN/leviathan-x-toolkit](https://github.com/LeviathanXCDN/leviathan-x-toolkit)
-- **Organization:** [github.com/leviathanxorg](https://github.com/leviathanxorg)
+- **GitHub:** [github.com/LeviathanXCDN](https://github.com/LeviathanXCDN)
